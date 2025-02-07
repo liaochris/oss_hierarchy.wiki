@@ -30,7 +30,7 @@ February 6th
 February 20th (2w)
 **Goals**
 - Validating causality with causal forest using micro-data
-- Use results from initial splits to explore further details/interesting mechanisms. See details in 
+- Use results from initial splits to explore further details/interesting mechanisms. See details in [20](https://github.com/liaochris/oss_hierarchy/issues/20)
 - Engineer heterogeneous causal forests to "discover" further trends
   - **Deliverable:** Initial results
 
