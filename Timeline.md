@@ -1,29 +1,29 @@
 Revisions to https://github.com/liaochris/oss_hierarchy/issues/2#issuecomment-2586042566
 
-January 16th
-**Goals**
-- Define what type of paper I'm going to write
-   - **Deliverable:** Introduction, Methods section for causal forest
-
-January 23rd
-**Goals**
-- Heterogeneous treatment effects 
-   - **Deliverable:** Causal Forest prelim results (some relevant papers [here](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3376992), potentially [here](https://web-p-ebscohost-com.ezp-prod1.hul.harvard.edu/ehost/pdfviewer/pdfviewer?vid=0&sid=c0577c4e-a76a-4919-bf19-3ed154754799%40redis) and [here](https://web-s-ebscohost-com.ezp-prod1.hul.harvard.edu/ehost/pdfviewer/pdfviewer?vid=0&sid=f4a96e3a-e402-452a-9712-12cec24629f3%40redis))
-   - Prereqs: 
-       - list of 1) hierarchy covariates 2) general covariates 
-       - Data for all hierarchical features
-
-January 30th
-**Goals**
-- Heterogeneous treatment effects 
-  -  **Deliverable:** Answers to causal forest follow-ups based on results from January 23rd deliverable
-
-February 6th
-**Goals**
-- Heterogeneous treatment effects 
-  -  **Deliverable:** Understanding which organizational features (or groups of organizational features) affect departure positively/negatively
-- Validating causality with causal forest using micro-data
-  -  **Deliverable:** Plan for how I'm going to use the micro-data to validate results from above deliverable
+~~January 16th~~  
+~~**Goals**~~  
+~~- Define what type of paper I'm going to write~~  
+~~- **Deliverable:** Introduction, Methods section for causal forest~~
+    
+~~January 23rd~~  
+~~**Goals**~~  
+~~- Heterogeneous treatment effects~~  
+~~- **Deliverable:** Causal Forest prelim results (some relevant papers [here](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3376992), potentially [here](https://web-p-ebscohost-com.ezp-prod1.hul.harvard.edu/ehost/pdfviewer/pdfviewer?vid=0&sid=c0577c4e-a76a-4919-bf19-3ed154754799%40redis) and [here](https://web-s-ebscohost-com.ezp-prod1.hul.harvard.edu/ehost/pdfviewer/pdfviewer?vid=0&sid=f4a96e3a-e402-452a-9712-12cec24629f3%40redis))~~  
+~~- Prereqs:~~  
+~~- list of 1) hierarchy covariates 2) general covariates~~  
+~~- Data for all hierarchical features~~
+    
+~~January 30th~~  
+~~**Goals**~~  
+~~- Heterogeneous treatment effects~~  
+~~-  **Deliverable:** Answers to causal forest follow-ups based on results from January 23rd deliverable~~
+    
+~~February 6th~~  
+~~**Goals**~~  
+~~- Heterogeneous treatment effects~~  
+~~-  **Deliverable:** Understanding which organizational features (or groups of organizational features) affect departure positively/negatively~~  
+~~- Validating causality with causal forest using micro-data~~  
+~~-  **Deliverable:** Plan for how I'm going to use the micro-data to validate results from above deliverable~~
 
 
 February 20th (2w)
