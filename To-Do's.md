@@ -1,4 +1,3 @@
-Specific todo's about data in https://github.com/liaochris/oss_hierarchy/issues/15
-
-- Revise model (see https://github.com/liaochris/oss_hierarchy/issues/10 for context)
-- Rewrite introduction (see https://github.com/liaochris/oss_hierarchy/issues/7)
+- Collect more data (see [#15](https://github.com/liaochris/oss_hierarchy/issues/15))
+- Revise model (see [#10](https://github.com/liaochris/oss_hierarchy/issues/10))
+- Rewrite introduction (see [#7](https://github.com/liaochris/oss_hierarchy/issues/7))
