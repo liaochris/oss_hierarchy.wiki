@@ -1,5 +1,4 @@
 Revisions to https://github.com/liaochris/oss_hierarchy/issues/2#issuecomment-2586042566
-Next step is to think about **deliverable** for each week. 
 
 ## Timeline
 January 16th
@@ -27,9 +26,12 @@ February 6th
 - Validating causality with causal forest using micro-data
   -  **Deliverable:** Plan for how I'm going to use the micro-data to validate results from above deliverable
 
+
 February 20th (2w)
 **Goals**
 - Validating causality with causal forest using micro-data
+- Use results from initial splits to explore further details/interesting mechanisms. See details in 
+- Engineer heterogeneous causal forests to "discover" further trends
   - **Deliverable:** Initial results
 
 March 6th (2w)
