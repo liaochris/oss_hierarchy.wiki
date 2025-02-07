@@ -1,4 +1,3 @@
-## Outline
 Subpoints are not necessarily subsections, just important aspects to remember
 
 - Introduction
