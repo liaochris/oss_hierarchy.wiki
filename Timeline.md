@@ -55,4 +55,5 @@ Need to do
 - causal forest heterogeneous treatment effects
 - Refine my analysis
 - Improve the model
+- Multiple treatments 
 
