@@ -17,6 +17,7 @@ Need to do
 #### March 6th
 - Construct interactions graph
 - Calculate and understand graph metrics, discuss during the meeting how the metrics align with 1) intuition and 2) what we're seeing in the graph
+- Priors for how each metric should affect the project in an ES
 
 #### March 13th
 - Improved graph metrics
