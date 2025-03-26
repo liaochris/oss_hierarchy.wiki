@@ -4,3 +4,4 @@
 - Robustness checks (see [#19](https://github.com/liaochris/oss_hierarchy/issues/19))
 - Extension ideas
 1) When can organizational structure absorb a departure (and not change), and when do they have to change?
+2) What type of language is in a software release? Can that tell me about whether I'm observing bug-fixing, or innovation?
