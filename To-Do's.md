@@ -5,3 +5,7 @@
 - Extension ideas
 1) When can organizational structure absorb a departure (and not change), and when do they have to change?
 2) What type of language is in a software release? Can that tell me about whether I'm observing bug-fixing, or innovation?
+3) Split by project age in event studies
+
+- Stylized Facts
+1) Think about what type of variation might motivate there being a point to studying departure
