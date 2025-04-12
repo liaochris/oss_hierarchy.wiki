@@ -1,3 +1,10 @@
+# Ruby Zhang
+- Identify company projects, use this subset as a robustness check for departures
+- Labor supply shocks to induce departures, such as changes in noncompete laws, COVID/RTO at a company (Noah suggested this)
+- Rename organizational structure to more specific words like coordination and communication
+- Adoption of org structure is partly endogeneous: Are particular individuals or types of work more conducive to ways of working, and how can I either account for that or use that as a launch pad to explore things further?
+- How can I use text data (comment text, commit text)
+
 # Noah Sobel-Lewin
 - Someone got promoted because the project's doing well, goes against idea that people are leaving bc projects on a downhill trend
 - Experiment with using just THE most important departure
