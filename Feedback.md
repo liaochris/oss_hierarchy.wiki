@@ -1,3 +1,6 @@
+# Matthew Lee Chen
+[writing_sample_draft_MLCcomments.pdf](https://github.com/user-attachments/files/23178887/writing_sample_draft_MLCcomments.pdf)
+
 # Emanuel Schertz
 - Advice for how to model: Two-level production function. In the bottom level, individual contributors, depending on organizational structure, combine to create output in different ways depending on organizational structure. This leads to intermediate outputs that we then aggregate? In a simple model we can say that the intermediate outcomes are evolving when departure occurs. 
 - It would be good, down the road, to think about 
@@ -15,7 +18,6 @@
 - Someone got promoted because the project's doing well, goes against idea that people are leaving bc projects on a downhill trend
 - Experiment with using just THE most important departure
 - Use LLMs for issue comment analysis
-- LLMs for issue comment analysis
 - Experiment with return to office orders by companies as a negative time shock
 
 # Krishna Dasari
