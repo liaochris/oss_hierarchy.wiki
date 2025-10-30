@@ -2,6 +2,53 @@
 
 See [2e333f7](https://github.com/liaochris/oss_hierarchy/commit/ca6cd5ad0077d9a58f405bfc3af4a06c72e333f7)
 
+### Jordan
+- See detailed comments here [writing_sample_draft2_JDRK.pdf](https://github.com/user-attachments/files/23223267/writing_sample_draft2_JDRK.pdf)
+- **Abstract:** Make it more clear what I **do** as opposed to **how I do it**.  
+- **Intro:** The paragraph on what I do has to be moved **way up**  
+  - I have cool data  
+  - I can look inside the structure of organizations, hence I can  
+  - I can ask cool questions and I can answer cool questions  
+  - **Challenges:** measurement → data, answer measurement  
+- **Results:** Move event studies up, emphasize them more (**THESE ARE NOVEL RESULTS**)  
+  - Set up heterogeneous treatment effects more based off event studies  
+  - We see organizations are affected – so what can we do about them  
+- **Abstract:** What do I do?  
+  - Don’t need to say how I do it, say what I do and punch everyone with cool stuff  
+- **Literature: production function**  
+  - Old school productivity functions: mix labor and capital  
+  - People think software production is different because it’s more O-ring, more intellectual  
+  - This is evidence that the production function for software  
+  - This can be an interesting connection to resilience  
+  - Connect this to why I’m conceptualizing resilience this way  
+
+
+### Noah
+- See detailed comments [writing_sample_draft2_NVSL.pdf](https://github.com/user-attachments/files/23223268/writing_sample_draft2_NVSL.pdf)
+- **Abstract:**  
+  - Make sure it’s causal effect  
+  - Surveys: emphasize that it eliminates survey response biases  
+- **Methods:**  
+  - Endogeneity would be a problem  
+- **Figures:**  
+  - Figure 1: define what a period is – 6 months  
+  - Make the text larger  
+  - Make y-axis numbers horizontal  
+  - Remove legend  
+  - Two per box ?? PRs and Releases  
+  - Clarify units are standard deviation in figure notes  
+  - **Broad:** Make figures self-contained  
+  - **Random Forest:**  
+    - Have some story about why it’s positive  
+  - **Policy tree:**  
+    - Put size of sample below each box  
+    - **Show, for all the 2-sample trees, what variables are shared**  
+- **Results:**  
+  - Discuss what the outcomes tell us: Emphasize that the outcomes are interesting  
+- **General:**  
+  - Change the forthcoming  
+  - Consider showing the difference with figures
+
 ### Matthew Lee Chen
 - See detailed  comments here: [writing_sample_draft_MLCcomments.pdf](https://github.com/user-attachments/files/23178887/writing_sample_draft_MLCcomments.pdf)
 - High level comments: Agree with Jesse's first comment - more clearly relate back to the literature
