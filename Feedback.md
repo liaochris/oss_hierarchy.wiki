@@ -2,7 +2,10 @@
 
 See [2e333f7](https://github.com/liaochris/oss_hierarchy/commit/ca6cd5ad0077d9a58f405bfc3af4a06c72e333f7)
 
-### Jordan
+### Jesse Shapiro
+[writing_sample_draft2_JMScomments.pdf](https://github.com/user-attachments/files/23433861/writing_sample_draft2_JMScomments.pdf)
+
+### Jordan Rosenthal-Kay
 - See detailed comments here [writing_sample_draft2_JDRK.pdf](https://github.com/user-attachments/files/23223267/writing_sample_draft2_JDRK.pdf)
 - **Abstract:** Make it more clear what I **do** as opposed to **how I do it**.  
 - **Intro:** The paragraph on what I do has to be moved **way up**  
@@ -23,7 +26,7 @@ See [2e333f7](https://github.com/liaochris/oss_hierarchy/commit/ca6cd5ad0077d9a5
   - Connect this to why I’m conceptualizing resilience this way  
 
 
-### Noah
+### Noah Sobel-Lewin
 - See detailed comments [writing_sample_draft2_NVSL.pdf](https://github.com/user-attachments/files/23223268/writing_sample_draft2_NVSL.pdf)
 - **Abstract:**  
   - Make sure it’s causal effect  
