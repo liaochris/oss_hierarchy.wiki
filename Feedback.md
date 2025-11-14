@@ -70,6 +70,7 @@ See [2e333f7](https://github.com/liaochris/oss_hierarchy/commit/ca6cd5ad0077d9a5
   - economics literature on how important the team vs the individual are, does the ceo matters for performance, coach matters, superstar individuals (superstars in teams) [(india)](https://www-nber-org.ezp-prod1.hul.harvard.edu/system/files/working_papers/w16658/w16658.pdf). Maybe something about the literature on estimating importance of individuals. Still two domains: add more detail on org practices one (production functions??), literature on individual importance. 
   - footnote about open source software and economics - thematic literature of relevance.
   - maybe stretching it: network - how things are affected when nodes are removed 
+- Additional comments from 11/13 discussion: Is there a way to feed in something "fundamental" to a model and have it learn what makes orgs resilient? 
 
 ## Pre-Draft
 ### Emanuel Schertz
