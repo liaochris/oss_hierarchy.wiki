@@ -1,3 +1,16 @@
+## Third Draft (post-applications) (**SOMETIME - RESYNC OVERLEAF**)
+
+### Luis Garicano
+
+- Story about why collaboration and coordination are required to ensure resilience makes sense and is clear. 
+- Read “Adaptive Organizations” paper (JPE, “Adaptive Organizations,” with Wouter and Tano Santos) and related QJE piece on quantitative + social skills (Deming)
+- Simple model: start with two or three people
+
+### Len Wisniewski
+
+- Code modularity is really important for handling the departure of people who are important, but not the "Linus Torvalds" equivalent. If someone leaves, is their effect on the codebase contained?
+- When someone is "Linux Torvalds", you really can't do much. This might be when organizational practices really matter. 
+
 ## Second Draft 
 
 See [2e333f7](https://github.com/liaochris/oss_hierarchy/commit/ca6cd5ad0077d9a58f405bfc3af4a06c72e333f7)
