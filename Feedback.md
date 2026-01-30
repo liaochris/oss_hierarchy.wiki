@@ -8,8 +8,13 @@
 
 ### Len Wisniewski
 
+#### Big Ideas
 - Code modularity is really important for handling the departure of people who are important, but not the "Linus Torvalds" equivalent. If someone leaves, is their effect on the codebase contained?
-- When someone is "Linux Torvalds", you really can't do much. This might be when organizational practices really matter. 
+- When someone is "Linux Torvalds", you really can't do much if they leave unless you have a successor. This might be when organizational practices really matter - training the successor?
+
+#### Other Notes
+- Many are paid as part of their OSS work (and sometimes even to do OSS work)
+- People **constantly** think about impact of departures and do anticipate when it's a really important individual
 
 ## Second Draft 
 
