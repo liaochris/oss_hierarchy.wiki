@@ -1,5 +1,29 @@
 ## Third Draft (post-applications) (**SOMETIME - RESYNC OVERLEAF**)
 
+### Harvard Economics Predec Workshop and HBS Research Associate Workshop
+- How does the effect of a departure vary by organization size?
+- Can you show that departures aren't endogenous to organizations reaching milestones, and hence no longer needing people?
+- Notice periods in Europe can be longer, for example 2 months
+- Use levels instead of standardized values? 
+- Tell us more about the organizations and what they’re like? Is there a more homoegenous subset of organizations I can focus on, to help everyone better understand the setting?
+- Tell us more about the departures and their nature
+- Are departures 1 or many people?
+- Why do some organizations perform better post-departure?
+- Can weight pull requests merged by some sort of metric like quality, size etc?
+- Address more what I can and cannot see in the data in writing and the slides
+- Can I leverage the data to show that departures are abrupt and ppl don’t know about them in advance?
+- Provide more context into these departures
+- Better contextualize the extent of the communication between members 
+- Find a way to more clearly explain how practices are defined
+- More summary statistics for organizations outcomes people sample 
+- How many hours a day are people spending on the software? 
+
+#### On the presentation style
+- Provide more detail on the organizational practices and what they measure
+- Get to exogeneity defense more quickly
+- See if I can spend more time on the forest
+- Emphasize why my breakdown of the grid is superior to shap values? 
+
 ### Luis Garicano
 
 - Story about why collaboration and coordination are required to ensure resilience makes sense and is clear. 
@@ -15,6 +39,11 @@
 #### Other Notes
 - Many are paid as part of their OSS work (and sometimes even to do OSS work)
 - People **constantly** think about impact of departures and do anticipate when it's a really important individual
+
+
+### Cashua Wang
+- Any way you can leverage deaths from American contributors, using the [deaths master file](https://dmf.ntis.gov/)?
+- Can you leverage departures related to mass layoffs? Presumably unrelated to the specific OSS if it's part of a company-wide layoff
 
 ## Second Draft 
 
