@@ -1,4 +1,4 @@
-## Third Draft (post-applications) 
+## For the third Draft (post-applications) 
 ### Harvard Economics Predec Workshop and HBS Research Associate Workshop
 - How does the effect of a departure vary by organization size?
 - Can you show that departures aren't endogenous to organizations reaching milestones, and hence no longer needing people?
