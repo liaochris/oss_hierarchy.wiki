@@ -1,3 +1,5 @@
-1) Develop a model of problem-solving that can a) explain which problems get solved and b) how organizational practices contribute to those problems being solved #31
+1) Write the third draft of the paper, described in #40, which will
+ - Improve the writing to clearly outline the paper's two goals: prediction and interpretation #32
+ - Incorporate the model developed in #31
+ - Address at least some of the robustness analyses in #30
 2) Develop improved outcomes for analysis #33
-3) Address robustness and extensions #30
