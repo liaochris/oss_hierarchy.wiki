@@ -23,6 +23,14 @@
 - See if I can spend more time on the forest
 - Emphasize why my breakdown of the grid is superior to shap values? 
 
+### Tom Sargent
+
+There’s been wide interest in this question. Here's some related work
+- Coase: theory of the firm
+- Williamson: books about organizations
+- Theory of teams: Marschak + radner (https://pubsonline.informs.org/doi/abs/10.1287/mnsc.1.2.127) 
+There are also applications in the army.
+
 ### Luis Garicano
 
 - Story about why collaboration and coordination are required to ensure resilience makes sense and is clear. 
